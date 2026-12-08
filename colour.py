@@ -1,5 +1,5 @@
 from rich import print
 
-print("[red] Claude missed, some classes or notes[/red]")
+print("[bold red] Claude missed[/bold red], some classes or [magenta]notes[/magenta]")
 print("[blue] don't you think so? [/blue]")
-print("[green] Claude missed [/green]")
+print("[green]Claude?[/green]")
